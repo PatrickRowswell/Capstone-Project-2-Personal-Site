@@ -41,3 +41,27 @@ p.job{
 p.indent{
     text-indent: 2em;
 }
+.div-link {
+    display: block;
+    width: 100%;
+    height: 100%;
+    text-decoration: none; 
+    cursor: pointer; 
+    color: inherit;
+}
+.text-shadow-outline-white {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8), 
+                -1px -1px 0 rgba(0, 0, 0, 0.8),  
+                 1px -1px 0 rgba(0, 0, 0, 0.8),
+                -1px  1px 0 rgba(0, 0, 0, 0.8),
+                 1px  1px 0 rgba(0, 0, 0, 0.8);
+}
+.text-shadow-black {
+    color: black;
+    text-shadow: 
+        1px 1px 0 #fff,
+       -1px -1px 0 #fff,  
+        1px -1px 0 #fff,
+       -1px  1px 0 #fff,
+        0px  0px 5px rgba(255, 255, 255, 0.8); 
+}
